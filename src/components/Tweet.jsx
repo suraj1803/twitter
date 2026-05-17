@@ -18,11 +18,11 @@ const Tweet = ({ id, content, likesCount, createdAt, onEditTweet }) => {
         )}
         <button
           className="tweet-edit-btn"
-          onClick={(event) => {
-            setIsEditing(!isEditing);
+          onClick={() => {
             if (isEditing) {
               onEditTweet(id, tweetContent);
             }
+            setIsEditing(!isEditing);
           }}
         >
           {isEditing ? "Save" : "Edit"}
